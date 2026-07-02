@@ -170,7 +170,7 @@ expand_var <- function(data, var) {
     select(-split_var)
 }
 
-ui <- navbarPage("PAND_EOS Articles Catalog",
+ui <- navbarPage("Pandemic EOS Dashboard",
                  
                  header = tags$head(
                        tags$style(HTML("
